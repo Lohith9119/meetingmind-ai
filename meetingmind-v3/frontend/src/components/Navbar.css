@@ -1,0 +1,133 @@
+.navbar {
+  height: 68px;
+  background: rgba(10,10,18,0.88);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nb-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nb-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-h);
+  font-size: 22px;
+  font-weight: 800;
+  color: white;
+  cursor: pointer;
+}
+
+.nb-logo span {
+  letter-spacing: -0.5px;
+}
+
+.nb-logo b {
+  color: #9d8df5;
+}
+
+.nb-links {
+  display: flex;
+  gap: 10px;
+}
+
+.nb-link {
+  height: 38px;
+  padding: 0 18px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #8d8aa7;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.nb-link:hover {
+  background: rgba(255,255,255,0.05);
+  color: white;
+}
+
+.nb-link.active {
+  background: rgba(111,92,232,0.18);
+  border-color: rgba(111,92,232,0.28);
+  color: #c9bbff;
+}
+
+.nb-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nb-badge {
+  height: 32px;
+  padding: 0 14px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nb-badge.live {
+  background: rgba(16,217,160,0.1);
+  color: #10d9a0;
+  border: 1px solid rgba(16,217,160,0.22);
+}
+
+.nb-user {
+  height: 42px;
+  padding: 0 10px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.06);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nb-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#6f5ce8,#9d8df5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 800;
+}
+
+.nb-name {
+  color: #d4d2e8;
+  font-size: 13px;
+}
+
+.nb-logout {
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: transparent;
+  color: #8f8ca9;
+  font-size: 12px;
+}
+
+.nb-logout:hover {
+  border-color: rgba(240,107,107,0.4);
+  color: #ff8f8f;
+}
